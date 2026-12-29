@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FilmBox Cinema</title>
+  <meta name="description" content="Official Privacy Policy &amp; App Terms for FilmBox Cinema Android application (com.gajarbotol.cinema)." />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <style>
+    :root {
+      --bg: #0c0c12;
+      --surface: #151520;
+      --border: #26263a;
+      --text: #e6e6f0;
+      --muted: #9898b2;
+      --accent: #e51e32;
+      --gold: #f5c518;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #231118 0%, var(--bg) 42%);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 24px 16px 56px;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #ff6b7a;
+      text-decoration: none;
+      margin-bottom: 16px;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .hero {
+      background: linear-gradient(135deg, #1d1524 0%, #14141f 100%);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      margin-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(245, 197, 24, 0.12);
+      border: 1px solid rgba(245, 197, 24, 0.28);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .meta { color: var(--muted); font-size: 13px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 16px;
+      border-radius: 4px;
+      background: var(--accent);
+    }
+    p, li { color: #cfcfe0; font-size: 14.5px; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      background: #1e1e2e;
+      color: #ff7c89;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    a { color: #ff5b6c; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back-link" href="./">&larr; Back to FilmBox Download Page</a>
+
+    <header class="hero">
+      <div class="badge">Official Legal &amp; Privacy Notice</div>
+      <h1>FilmBox Cinema — Privacy Policy</h1>
+      <p class="meta">
+        Package ID: <code>com.gajarbotol.cinema</code> &nbsp;&bull;&nbsp;
+        Developer: <strong>Gajarbotol</strong> &nbsp;&bull;&nbsp;
+        Effective Date: December 29, 2026
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>1. Overview</h2>
+      <p>
+        FilmBox Cinema ("the App") is a native Android and Android TV media player and catalogue browser developed by
+        <strong>Gajarbotol</strong>. We respect your privacy and collect only the minimal technical information required
+        to deliver reliable playback, push announcements, and application security.
+      </p>
+      <p>
+        FilmBox does <strong>not</strong> require user registration, accounts, passwords, phone numbers, contacts,
+        SMS, precise GPS location, camera, or microphone access.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Information We Collect</h2>
+      <ul>
+        <li><strong>Anonymous Installation Identifier:</strong> A randomly generated app-specific UUID (<code>device_id</code>) stored locally on your device to deliver feature configuration, optional VIP ad-free status, and targeted notices.</li>
+        <li><strong>Basic Device &amp; App Diagnostics:</strong> App version code/name, device manufacturer/model, Android OS version, and cryptographic app integrity attestation used to prevent tampered or unofficial builds.</li>
+        <li><strong>Push Notification Token (Optional):</strong> If Google Play Services is available, a Firebase Cloud Messaging (FCM) token is used strictly to deliver announcements and release alerts.</li>
+        <li><strong>On-Device Local Data:</strong> Your Watchlist ("My List"), Continue Watching timestamps, recent searches, download queue, and custom font preferences are stored locally in private SQLite storage on your device and are never uploaded to our servers.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Android Permissions Explained</h2>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Required for streaming, catalogue browsing, Wi-Fi-only download checks, and configuration sync.</li>
+        <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_DATA_SYNC</code> &amp; <code>WAKE_LOCK</code>: Keeps background media downloads reliable and prevents screen sleep during video playback.</li>
+        <li><code>POST_NOTIFICATIONS</code>: Displays live download progress, Pause/Resume controls, and important announcements (Android 13+, user-controlled).</li>
+        <li><code>WRITE_EXTERNAL_STORAGE</code> (Android 8–9 only): Saves offline downloaded media to <code>Download/Movies</code> on legacy Android versions.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Security &amp; Data Protection</h2>
+      <p>
+        All control-plane communications between FilmBox and our backend use HTTPS combined with Encrypt-then-MAC
+        (AES-256-CBC + HMAC-SHA256) transport encryption, anti-replay nonces, and strict certificate verification.
+        We never sell, rent, or trade user data to third-party data brokers.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Third-Party Services &amp; Content</h2>
+      <p>
+        FilmBox uses <strong>Google Firebase Cloud Messaging (FCM)</strong> for push notifications. Third-party media
+        sources or external links opened from the app are governed by their respective websites' privacy policies and
+        terms of service.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Children's Privacy</h2>
+      <p>
+        FilmBox does not knowingly collect personally identifiable information from children under 13. Because no
+        personal accounts are created, no personal profile data is stored on our servers.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Data Deletion &amp; Contact</h2>
+      <p>
+        You may clear all local watch history, search history, downloads, and preferences at any time directly inside
+        the App or by uninstalling FilmBox. For privacy inquiries, support, or copyright/DMCA notices, contact the
+        developer directly:
+      </p>
+      <ul>
+        <li>Telegram Support: <a href="https://t.me/Gajarbotol" target="_blank" rel="noopener">https://t.me/Gajarbotol</a> (@Gajarbotol)</li>
+        <li>Official Download Page: <a href="https://gajarbotol.github.io/filmbox/">https://gajarbotol.github.io/filmbox/</a></li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 FilmBox Cinema by Gajarbotol. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
